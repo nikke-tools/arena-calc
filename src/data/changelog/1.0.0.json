@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "date": "2025-06-29",
+  "type": "major",
+  "changes": {
+    "added": [
+      {
+        "en": "Initial release with core team building functionality",
+        "zh": "初版发布, 支持国际服和国服"
+      },
+      {
+        "en": "Support for 168  NIKKE characters (some characters may have slight calculation errors due to their special abilities)",
+        "zh": "国际服: 支持所有妮姬 (个别计算数据可能有一点误差, 因为她们比较特殊)"
+      },
+      {
+        "en": "Support for 70  NIKKE characters",
+        "zh": "国服: 支持 70 个妮姬"
+      },
+      {
+        "en": "Charge speed calculation and timeline visualization",
+        "zh": "充能速度计算和时间线可视化"
+      },
+      {
+        "en": "Support for international Jackal hit charge",
+        "zh": "支持国际服豺狼受击充能"
+      },
+      {
+        "en": "Support for special characters: Scarlet: Black Shadow, Cinderella, Raven, etc.",
+        "zh": "支持特殊角色: 黑莲, 灰姑娘, 渡鸦等"
+      },
+      {
+        "en": "Multi-language support (English, Chinese)",
+        "zh": "多语言支持（英语、中文）"
+      }
+    ]
+  }
+}

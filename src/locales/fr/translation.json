@@ -1,0 +1,31 @@
+{
+  "common": {
+    "welcome": "Bienvenue à NIKKE",
+    "language": "Langue",
+    "switchLanguage": "Changer de langue"
+  },
+  "navigation": {
+    "title": "Outils NIKKE Arena",
+    "home": "Accueil",
+    "homeDescription": "Constructeur d'équipe & calculateur",
+    "about": "À propos",
+    "aboutDescription": "Crédits & informations",
+    "contact": "Contact"
+  },
+  "teamBuilder": {
+    "clearAllCharacters": "Effacer tous les personnages",
+    "battleAnalysis": "Analyse de combat"
+  },
+  "characterList": {
+    "title": "Liste des personnages",
+    "description": "Cliquez sur un personnage pour l'ajouter à la première case disponible dans l'équipe active",
+    "searchPlaceholder": "Rechercher des personnages",
+    "hideRarelyUsed": "Masquer les personnages rarement utilisés",
+    "showRarelyUsed": "Afficher les personnages rarement utilisés",
+    "charactersCount": "Personnages: {{visible}} / {{total}}"
+  },
+  "skillTimeline": {
+    "chargeFull": "Charge Complète",
+    "time": "Temps"
+  }
+}

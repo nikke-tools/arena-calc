@@ -1,0 +1,100 @@
+/* Character card click animation */
+.characterCard {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.1s ease-in-out;
+  transform-origin: center;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  will-change: transform;
+}
+
+.characterCardPressed {
+  transform: scale(0.95);
+}
+
+/* Selected character card style */
+.characterCardSelected {
+  outline: 2px solid #4dabf7;
+  outline-offset: -2px;
+}
+
+/* Character name overlay styles */
+.characterNameOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 2px 3px;
+  overflow: hidden;
+  height: 20px;
+  line-height: 1;
+}
+
+/* Dark mode overlay */
+[data-mantine-color-scheme='dark'] .characterNameOverlay {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+/* Character name with scrolling animation */
+.characterName {
+  white-space: nowrap;
+  display: inline-block;
+  width: auto;
+  overflow: visible;
+  max-width: none;
+  line-height: 1;
+}
+
+/* Only apply animation when text is overflowing */
+.characterName.scrolling {
+  animation: scrollText 8s linear infinite;
+  animation-delay: 1s;
+  padding-right: 20px;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Disable text selection during click animation */
+.characterCardPressed * {
+  user-select: none;
+}
+
+/* Selected character overlay */
+.characterCardSelected::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.characterCardSelected::before {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  z-index: 2;
+}

@@ -1,0 +1,185 @@
+{
+  "common": {
+    "welcome": "欢迎来到 NIKKE",
+    "language": "语言",
+    "switchLanguage": "切换语言",
+    "close": "关闭",
+    "apply": "应用",
+    "save": "保存",
+    "cancel": "取消",
+    "reset": "重置",
+    "version": "版本"
+  },
+  "navigation": {
+    "title": "NIKKE 竞技场工具",
+    "home": "首页",
+    "homeDescription": "队伍构建 & 计算器",
+    "about": "关于",
+    "aboutDescription": "鸣谢与信息",
+    "gameTips": "游戏攻略",
+    "gameTipsDescription": "小技巧 & 隐藏细节",
+    "contact": "联系",
+    "changelog": "更新日志",
+    "changelogDescription": "版本历史与更新记录"
+  },
+  "serverRegion": {
+    "global": "外服",
+    "china": "国服"
+  },
+  "teamBuilder": {
+    "clearAllCharacters": "清除所有角色",
+    "battleAnalysis": "对战分析",
+    "showChargeTimeline": "显示充能时间线",
+    "chargeTimeline": "充能时间线",
+    "swapTeams": "交换队伍",
+    "selectCharacter": "选择角色"
+  },
+  "characterSelection": {
+    "title": "选择角色"
+  },
+  "characterList": {
+    "searchPlaceholder": "搜索角色",
+    "hideRarelyUsed": "隐藏不常用角色",
+    "showRarelyUsed": "显示不常用角色",
+    "charactersCount": "角色: {{visible}} / {{total}}"
+  },
+  "characterSettings": {
+    "title": "角色设置",
+    "equipments": "装备",
+    "chargeSpeed": "蓄力速度 {{index}}",
+    "cubeChargeSpeed": "魔方提供蓄力速度",
+    "totalChargeSpeed": "总蓄力速度",
+    "frameReduction": "减少帧数",
+    "currentFrames": "当前帧数"
+  },
+  "cube": {
+    "title": "魔方",
+    "type": "魔方类型",
+    "value": "数值",
+    "none": "无",
+    "adjutant": "遗迹促进魔方",
+    "quantum": "遗迹量子魔方"
+  },
+  "filters": {
+    "all": "全部",
+    "phase": "爆裂阶段",
+    "elements": "元素",
+    "weapons": "武器",
+    "classes": "职业",
+    "manufacturers": "制造商",
+    "clearAll": "清除全部",
+    "noCharacters": "未找到角色",
+    "rarity": "稀有度"
+  },
+  "elements": {
+    "1": "燃烧",
+    "2": "风压",
+    "3": "铁甲",
+    "4": "电击",
+    "5": "水冷"
+  },
+  "weaponTypes": {
+    "SG": "霰弹枪",
+    "SMG": "冲锋枪",
+    "AR": "步枪",
+    "MG": "机枪",
+    "SR": "狙击步枪",
+    "RL": "发射器"
+  },
+  "characterClasses": {
+    "Attacker": "火力型",
+    "Defender": "防御型",
+    "Supporter": "辅助型"
+  },
+  "manufacturers": {
+    "Missilis": "米西利斯",
+    "Elysion": "极乐净土",
+    "Tetra": "泰特拉",
+    "Pilgrim": "朝圣者",
+    "Abnormal": "反常"
+  },
+  "skillTimeline": {
+    "chargeFull": "充能满",
+    "time": "时间",
+    "charge": "充能",
+    "chargeAtTime": "当前时间点充能",
+    "noahStart": "诺雅无敌开始",
+    "noahEnd": "诺雅无敌结束",
+    "keyPoints": "关键点",
+    "skillDuration": "技能持续时间",
+    "attackTeam": "进攻队",
+    "defenseTeam": "防守队",
+    "keyPointsLabels": {
+      "1RL": "1RL",
+      "2RL": "2RL",
+      "3RL": "3RL",
+      "4RL": "4RL",
+      "5RL": "5RL",
+      "6RL": "6RL",
+      "Stun": "小美人鱼眩晕",
+      "Rosanna": "罗珊娜消除 buff"
+    }
+  },
+  "chargeTimeline": {
+    "time": "时间",
+    "charge": "充能",
+    "totalCharge": "总充能",
+    "cumulativeCharge": "累计充能",
+    "targets": "目标",
+    "linkCharge": "豺狼链接充能",
+    "attackTeam": "进攻队",
+    "defenseTeam": "防守队",
+    "defenseTeamSkill": "防守队爆裂技能",
+    "attackTeamSkill": "进攻队爆裂技能",
+    "scarletCounterAttackCharge": "红莲反击充能"
+  },
+  "gameTips": {
+    "description": "游戏小技巧和隐藏细节，帮助你更好地游玩NIKKE",
+    "categories": {
+      "general": "通用技巧",
+      "battle": "战斗技巧",
+      "team": "队伍搭配",
+      "settings": "设置优化"
+    },
+    "general": {
+      "tip1": {
+        "title": "日常任务优化",
+        "content": "建议优先完成每日任务和签到，这些能提供稳定的资源收入。"
+      },
+      "tip2": {
+        "title": "资源管理",
+        "content": "合理分配金币和经验值，优先升级主力队伍的角色。"
+      }
+    },
+    "battle": {
+      "tip1": {
+        "title": "元素克制",
+        "content": "了解元素相克关系，合理搭配队伍能大幅提升战斗效率。"
+      },
+      "tip2": {
+        "title": "技能时机",
+        "content": "掌握技能释放时机，在关键时刻使用爆发技能能够扭转战局。"
+      }
+    },
+    "team": {
+      "tip1": {
+        "title": "职业平衡",
+        "content": "保持队伍中火力型、防御型、辅助型角色的平衡配置。"
+      },
+      "tip2": {
+        "title": "装备搭配",
+        "content": "根据角色定位选择合适的装备，提升整体团队战斗力。"
+      }
+    },
+    "settings": {
+      "tip1": {
+        "title": "画质设置",
+        "content": "根据设备性能调整画质设置，保证游戏流畅运行。"
+      },
+      "tip2": {
+        "title": "自动战斗",
+        "content": "合理使用自动战斗功能，可以提高刷图效率。"
+      }
+    }
+  }
+}

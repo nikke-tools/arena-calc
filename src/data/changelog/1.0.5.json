@@ -1,0 +1,33 @@
+{
+  "version": "1.0.5",
+  "date": "2025-07-04",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "Add new character Sora",
+        "zh": "添加新角色索拉"
+      }
+    ],
+    "changed": [
+      {
+        "en": "Optimize drag effect, remove transition animation, and keep the same effect as dragging characters in the game",
+        "zh": "优化拖动效果, 去除过渡动画, 和游戏中拖动角色换位置保持一样的效果"
+      },
+      {
+        "en": "Only add selected style to the current selected team in the character list, not to the other team's characters",
+        "zh": "角色列表只给当前选中的队伍增加选中样式, 不给在另一个队伍中的角色增加选中样式"
+      }
+    ],
+    "fixed": [
+      {
+        "en": "Fix some translation issues",
+        "zh": "修复一些翻译问题"
+      },
+      {
+        "en": "(China Server) Fix Harran charge calculation error",
+        "zh": "(国服) 修复哈兰充能计算错误, 感谢 @迪恩 的反馈"
+      }
+    ]
+  }
+}

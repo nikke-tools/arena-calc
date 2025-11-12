@@ -1,0 +1,27 @@
+{
+  "version": "1.1.2",
+  "date": "2025-07-25",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "Add toggle control for Scarlet's counter-attack charge calculation. Now can enable/disable this feature per team via the sword icon on Scarlet's portrait",
+        "zh": "新增红莲反击充能计算开关控制。现在可以通过红莲头像上的剑形图标为每个队伍单独启用/禁用此功能"
+      },
+      {
+        "en": "China server: Add new characters Jackal and Biscuit",
+        "zh": "国服: 新增豺狼和饼干"
+      }
+    ],
+    "fixed": [
+      {
+        "en": "Fix incorrect weapon type mapping between Submachine Gun and Machine Gun",
+        "zh": "修复 SMG 和 MG 武器类型映射错误"
+      },
+      {
+        "en": "Optimize character list scrollbar behavior - now only shows when needed",
+        "zh": "优化角色列表滚动条行为 - 现在仅在需要时显示"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "date": "2025-06-29",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "Added swap teams button",
+        "zh": "添加交换队伍按钮"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.1.7",
+  "date": "2025-10-05",
+  "type": "minor",
+  "changes": {
+    "fixed": [
+      {
+        "en": "Global server: Fix charge calculation error for Vesti: Tactical Upgrade, thanks to @DEEN for the feedback",
+        "zh": "外服: 修复 <贝丝蒂: 战术升级> 充能计算错误, 感谢 @迪恩 的反馈"
+      }
+    ]
+  }
+}
+
+

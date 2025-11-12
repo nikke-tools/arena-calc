@@ -1,0 +1,31 @@
+{
+  "common": {
+    "welcome": "NIKKE에 오신 것을 환영합니다",
+    "language": "언어",
+    "switchLanguage": "언어 변경"
+  },
+  "navigation": {
+    "title": "NIKKE 아레나 도구",
+    "home": "홈",
+    "homeDescription": "팀 빌더 & 계산기",
+    "about": "소개",
+    "aboutDescription": "크레딧 & 정보",
+    "contact": "연락처"
+  },
+  "teamBuilder": {
+    "clearAllCharacters": "모든 캐릭터 삭제",
+    "battleAnalysis": "전투 분석"
+  },
+  "characterList": {
+    "title": "캐릭터 목록",
+    "description": "클릭하여 캐릭터를 추가하세요",
+    "searchPlaceholder": "캐릭터 검색",
+    "hideRarelyUsed": "자주 사용되지 않는 캐릭터 숨기기",
+    "showRarelyUsed": "자주 사용되지 않는 캐릭터 표시",
+    "charactersCount": "캐릭터: {{visible}} / {{total}}"
+  },
+  "skillTimeline": {
+    "chargeFull": "충전 완료",
+    "time": "시간"
+  }
+}

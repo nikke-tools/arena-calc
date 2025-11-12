@@ -1,0 +1,21 @@
+{
+  "version": "1.1.3",
+  "date": "2025-08-28",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "Global server: Add support for Phase 3 Treasure Collection characters, Summer event characters, and Tactical Upgrade characters",
+        "zh": "外服: 支持第三期珍藏品角色、夏日活动角色以及战术升级角色"
+      },
+      {
+        "en": "Global server: Add special charge calculation for Vesti: Tactical Upgrade; special thanks to @Achelous for the calculation logic",
+        "zh": "外服: 新增贝斯蒂·战术升级的特殊充能计算；谢谢 @河神 提供的计算逻辑"
+      },
+      {
+        "en": "China server: Add support for Viper and Anis: Sparkling Summer",
+        "zh": "国服: 支持毒蛇和阿妮斯·闪耀夏日"
+      }
+    ]
+  }
+}

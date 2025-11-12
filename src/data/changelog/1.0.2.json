@@ -1,0 +1,17 @@
+{
+  "version": "1.0.2",
+  "date": "2025-06-30",
+  "type": "minor",
+  "changes": {
+    "fixed": [
+      {
+        "en": "Fixed Drake(Treasure)'s extra attack bug, extra attack should be delayed by 12 frames",
+        "zh": "修复德雷克珍藏品额外攻击 bug, 额外攻击应该延时 12 帧"
+      },
+      {
+        "en": "Fixed the bug that the charge timeline of the same character in both attack and defense teams is not displayed",
+        "zh": "修复当两个队伍有同一名角色时, 防御方中该角色对应的充能时间线不显示的 bug"
+      }
+    ]
+  }
+}

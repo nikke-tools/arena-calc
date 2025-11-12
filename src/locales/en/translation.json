@@ -1,0 +1,187 @@
+{
+  "common": {
+    "welcome": "Welcome to NIKKE",
+    "language": "Language",
+    "switchLanguage": "Switch Language",
+    "close": "Close",
+    "apply": "Apply",
+    "save": "Save",
+    "cancel": "Cancel",
+    "reset": "Reset",
+    "version": "Version"
+  },
+  "navigation": {
+    "title": "NIKKE Arena Tools",
+    "home": "Home",
+    "homeDescription": "Team builder & calculator",
+    "about": "About",
+    "aboutDescription": "Credits and information",
+    "gameTips": "Game Tips",
+    "gameTipsDescription": "Tips & hidden details",
+    "contact": "Contact",
+    "changelog": "Changelog",
+    "changelogDescription": "Version history and updates"
+  },
+  "serverRegion": {
+    "global": "GA",
+    "china": "CN"
+  },
+  "teamBuilder": {
+    "clearAllCharacters": "Clear All Characters",
+    "battleAnalysis": "Battle Analysis",
+    "showChargeTimeline": "Show Charge Timeline",
+    "chargeTimeline": "Charge Timeline",
+    "swapTeams": "Swap Teams",
+    "selectCharacter": "Select Character"
+  },
+  "characterSelection": {
+    "title": "Select Character"
+  },
+  "characterList": {
+    "searchPlaceholder": "Search characters",
+    "hideRarelyUsed": "Hide Rarely Used",
+    "showRarelyUsed": "Show Rarely Used",
+    "charactersCount": "Characters: {{visible}} / {{total}}"
+  },
+  "characterSettings": {
+    "title": "Character Settings",
+    "equipments": "Equipments",
+    "chargeSpeed": "Charge Speed {{index}}",
+    "cubeChargeSpeed": "Cube Charge Speed",
+    "totalChargeSpeed": "Total Charge Speed",
+    "frameReduction": "Frame Reduction",
+    "currentFrames": "Current Frames"
+  },
+  "cube": {
+    "title": "Cube",
+    "type": "Cube Type",
+    "value": "Value",
+    "none": "None",
+    "adjutant": "Adjutant Cube",
+    "quantum": "Quantum Cube"
+  },
+  "filters": {
+    "all": "All",
+    "phase": "Burst Phase",
+    "elements": "Elements",
+    "weapons": "Weapons",
+    "classes": "Classes",
+    "manufacturers": "Manufacturers",
+    "clearAll": "Clear All",
+    "clearSection": "Clear",
+    "filters": "Filters",
+    "noCharacters": "No characters found",
+    "rarity": "Rarity"
+  },
+  "elements": {
+    "1": "Fire",
+    "2": "Wind",
+    "3": "Iron",
+    "4": "Electric",
+    "5": "Water"
+  },
+  "weaponTypes": {
+    "SG": "Shotgun",
+    "SMG": "Submachine Gun",
+    "AR": "Assault Rifle",
+    "MG": "Machine Gun",
+    "SR": "Sniper Rifle",
+    "RL": "Rocket Launcher"
+  },
+  "characterClasses": {
+    "Attacker": "Attacker",
+    "Defender": "Defender",
+    "Supporter": "Supporter"
+  },
+  "manufacturers": {
+    "Missilis": "Missilis",
+    "Elysion": "Elysion",
+    "Tetra": "Tetra",
+    "Pilgrim": "Pilgrim",
+    "Abnormal": "Abnormal"
+  },
+  "skillTimeline": {
+    "chargeFull": "Charge Full",
+    "time": "Time",
+    "charge": "Charge",
+    "chargeAtTime": "Charge at Time",
+    "noahStart": "Noah Start",
+    "noahEnd": "Noah End",
+    "keyPoints": "Key Points",
+    "skillDuration": "Skill Duration",
+    "attackTeam": "Attack Team",
+    "defenseTeam": "Defense Team",
+    "keyPointsLabels": {
+      "1RL": "1RL",
+      "2RL": "2RL",
+      "3RL": "3RL",
+      "4RL": "4RL",
+      "5RL": "5RL",
+      "6RL": "6RL",
+      "Stun": "Little Mermaid Stun",
+      "Rosanna": "Rosanna Buff Removal"
+    }
+  },
+  "chargeTimeline": {
+    "time": "Time",
+    "charge": "Charge",
+    "totalCharge": "Total Charge",
+    "cumulativeCharge": "Cumulative Charge",
+    "targets": "Targets",
+    "linkCharge": "Jackal Link Charge",
+    "attackTeam": "Attack Team",
+    "defenseTeam": "Defense Team",
+    "defenseTeamSkill": "Defense Team Burst Skill",
+    "attackTeamSkill": "Attack Team Burst Skill",
+    "scarletCounterAttackCharge": "Scarlet Counter Attack Charge"
+  },
+  "gameTips": {
+    "description": "Game tips and hidden details to help you play NIKKE better",
+    "categories": {
+      "general": "General Tips",
+      "battle": "Battle Tips",
+      "team": "Team Composition",
+      "settings": "Settings Optimization"
+    },
+    "general": {
+      "tip1": {
+        "title": "Daily Task Optimization",
+        "content": "Prioritize completing daily quests and login rewards for steady resource income."
+      },
+      "tip2": {
+        "title": "Resource Management",
+        "content": "Allocate credits and experience wisely, focusing on upgrading your main team first."
+      }
+    },
+    "battle": {
+      "tip1": {
+        "title": "Element Advantage",
+        "content": "Understanding elemental weaknesses and building balanced teams greatly improves combat efficiency."
+      },
+      "tip2": {
+        "title": "Skill Timing",
+        "content": "Master skill timing and use burst skills at crucial moments to turn the tide of battle."
+      }
+    },
+    "team": {
+      "tip1": {
+        "title": "Class Balance",
+        "content": "Maintain a balanced composition of Attackers, Defenders, and Supporters in your team."
+      },
+      "tip2": {
+        "title": "Equipment Synergy",
+        "content": "Choose appropriate equipment based on character roles to maximize overall team effectiveness."
+      }
+    },
+    "settings": {
+      "tip1": {
+        "title": "Graphics Settings",
+        "content": "Adjust graphics settings according to your device performance for smooth gameplay."
+      },
+      "tip2": {
+        "title": "Auto Battle",
+        "content": "Use auto battle features wisely to improve farming efficiency."
+      }
+    }
+  }
+}

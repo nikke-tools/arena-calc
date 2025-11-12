@@ -1,0 +1,19 @@
+{
+  "version": "1.1.0",
+  "date": "2025-07-08",
+  "type": "minor",
+  "changes": {
+    "changed": [
+      {
+        "en": "Optimize the whole UI, use mini square cards in the character list to save space, directly display detailed charge timeline, and be able to see the charge bottleneck at a glance. Note: This update makes the app almost unusable on mobile devices, and the mobile UI is under development...",
+        "zh": "优化整个 UI, 角色列表使用迷你正方形卡片, 节约空间, 直接显示详细充能时间线, 能够一眼看出充能瓶颈. 注意: 此次更新导致在手机端上几乎不可用, 手机端 UI 正在开发中..."
+      }
+    ],
+    "fixed": [
+      {
+        "en": "Fix Raven charge calculation error, thanks to @DEEN for the feedback and @Achelous for the data",
+        "zh": "(外服) 修复渡鸦充能计算错误, 感谢 @迪恩 的反馈以及 @河神 的数据"
+      }
+    ]
+  }
+}

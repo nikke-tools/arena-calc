@@ -1,0 +1,19 @@
+{
+  "version": "1.1.5",
+  "date": "2025-09-05",
+  "type": "minor",
+  "changes": {
+    "fixed": [
+      {
+        "en": "Fix manufacturer confusion between Missilis and Elysion",
+        "zh": "修复米西利斯和极乐净土混淆的问题"
+      }
+    ],
+    "changed": [
+      {
+        "en": "Global server: Adjust link charge calculation to match in-game behavior, the link charge amount is restored. Thanks to @DEEN for the feedback",
+        "zh": "外服: 豺狼链接充能获取量恢复正常, 与目前游戏表现一致. 感谢 @迪恩 的反馈"
+      }
+    ]
+  }
+}

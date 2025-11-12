@@ -1,0 +1,30 @@
+{
+  "common": {
+    "welcome": "NIKKEへようこそ",
+    "language": "言語",
+    "switchLanguage": "言語を切り替える"
+  },
+  "navigation": {
+    "title": "NIKKE アリーナツール",
+    "home": "ホーム",
+    "homeDescription": "チーム編成 & 計算機",
+    "about": "約",
+    "aboutDescription": "クレジット & 情報",
+    "contact": "連絡先"
+  },
+  "teamBuilder": {
+    "clearAllCharacters": "全てのキャラクターをクリア",
+    "battleAnalysis": "戦闘分析"
+  },
+  "characterList": {
+    "title": "キャラクターリスト",
+    "description": "クリックしてキャラクターを追加してください",
+    "searchPlaceholder": "キャラクターを検索",
+    "hideRarelyUsed": "あまり使用されないキャラクターを非表示",
+    "showRarelyUsed": "あまり使用されないキャラクターを表示",
+    "charactersCount": "キャラクター: {{visible}} / {{total}}"
+  },
+  "skillTimeline": {
+    "chargeFull": "チャージ満了"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.4",
+  "date": "2025-07-02",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "Support the ability of Tia to re-enter the first phase, thanks to Achelous for testing how many frames are needed for 1 phase -> 1 phase",
+        "zh": "支持蒂亚重新使全队进入一阶段的特性, 感谢 @河神 测试 1 阶段 -> 1 阶段需要多少帧"
+      }
+    ]
+  }
+}

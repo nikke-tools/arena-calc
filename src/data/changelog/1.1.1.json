@@ -1,0 +1,19 @@
+{
+  "version": "1.1.1",
+  "date": "2025-07-19",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "Add support for Scarlet's counter-attack charge calculation. Note: This calculation uses mathematical expectation (base charge × 30% trigger probability), actual results may vary due to randomness",
+        "zh": "新增红莲反击充能计算支持。注意: 此计算采用数学期望(基础充能 x 30% 触发概率)，实际结果因随机性可能有所不同"
+      }
+    ],
+    "fixed": [
+      {
+        "en": "Fix missing Y-axis labels for link charge when all data is filtered out",
+        "zh": "修复豺狼链接充能无数据时 Y 轴标签消失的问题"
+      }
+    ]
+  }
+}

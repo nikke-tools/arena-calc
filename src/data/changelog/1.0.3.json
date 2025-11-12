@@ -1,0 +1,23 @@
+{
+  "version": "1.0.3",
+  "date": "2025-06-30",
+  "type": "minor",
+  "changes": {
+    "fixed": [
+      {
+        "en": "Fixed the bug that the key point frame number is wrong, thanks to Achelous's feedback",
+        "zh": "修复关键点帧数不对的问题, 感谢 @河神 的反馈"
+      },
+      {
+        "en": "Fixed the bug that the charge of machine gun is not calculated correctly after 180 frames",
+        "zh": "修复机枪充能在 180 帧后少计算的问题"
+      }
+    ],
+    "changed": [
+      {
+        "en": "Optimized the server switch button, thanks to DEEN's suggestion",
+        "zh": "优化服务器切换按钮, 感谢迪恩的建议"
+      }
+    ]
+  }
+}

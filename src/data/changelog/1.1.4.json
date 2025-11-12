@@ -1,0 +1,19 @@
+{
+  "version": "1.1.4",
+  "date": "2025-08-30",
+  "type": "minor",
+  "changes": {
+    "added": [
+      {
+        "en": "China server: Add Blanc and Noir",
+        "zh": "国服: 新增布兰儿与诺亚尔"
+      }
+    ],
+    "changed": [
+      {
+        "en": "Global server: Adjust link charge calculation to match in-game behavior, the link charge amount is doubled. Thanks to @Achelous and @DEEN for the feedback",
+        "zh": "外服: 豺狼链接充能获取量翻倍, 与目前游戏表现一致. 感谢 @河神 与 @迪恩 的反馈"
+      }
+    ]
+  }
+}

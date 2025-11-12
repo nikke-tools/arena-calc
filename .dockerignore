@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+README.md
+README.i18n.md
+README_updater.md
+.env
+.nyc_output
+coverage
+.vscode
+.idea
+.husky
+dist
+.DS_Store
+*.log 

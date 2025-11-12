@@ -1,0 +1,45 @@
+services:
+  web:
+    image: nikke-ui:v1.1.7
+    build:
+      context: ..
+      dockerfile: .docker/Dockerfile
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    container_name: nikke-ui
+    volumes:
+      - ./logs:/var/log/nginx
+    environment:
+      - NODE_ENV=production
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.nikke-ui.rule=Host(`localhost`)"
+      - "traefik.http.services.nikke-ui.loadbalancer.server.port=80"
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+  goaccess:
+    image: allinurl/goaccess
+    volumes:
+      - type: bind
+        source: ./logs
+        target: /var/log/nginx
+        read_only: true
+    command:
+      - goaccess
+      - /var/log/nginx/access.log
+      - -o
+      - /report.html
+      - --log-format
+      - COMBINED
+      - --real-time-html
+    ports:
+      - "7899:7890"
+
+networks:
+  default:
+    name: nikke-network

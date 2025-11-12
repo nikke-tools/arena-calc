@@ -1,0 +1,20 @@
+@keyframes breathe {
+  0%,
+  100% {
+    outline-width: 2px;
+    outline-offset: 3px;
+    outline-color: #3b82f6;
+  }
+  50% {
+    outline-width: 2px;
+    outline-offset: 5px;
+    outline-color: #3b82f6;
+  }
+}
+
+.breathing {
+  animation: breathe 1s ease-in-out infinite;
+  border-radius: 8px;
+  outline-style: solid;
+  outline-color: #3b82f6;
+}

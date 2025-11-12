@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIKKE Arena Tools</title>
+    <style>
+      html,
+      body,
+      #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        /* Hide scrollbar for webkit browsers (Chrome, Safari, Edge) */
+        -ms-overflow-style: none;
+        /* Internet Explorer 10+ */
+        scrollbar-width: none;
+        /* Firefox */
+        overflow-y: auto;
+      }
+
+      html::-webkit-scrollbar,
+      body::-webkit-scrollbar {
+        display: none;
+      }
+
+      #root {
+        display: flex;
+        flex-direction: column;
+        overflow-x: hidden;
+      }
+
+      /* Light theme - default */
+      html,
+      body {
+        background-color: #ffffff;
+        color: #000000;
+      }
+
+      /* Dark theme */
+      @media (prefers-color-scheme: dark) {
+
+        html,
+        body {
+          background-color: #1a1b1e;
+          color: #c1c2c5;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+
+</html>
